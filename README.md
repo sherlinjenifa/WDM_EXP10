@@ -1,5 +1,5 @@
 ### EX10 [PROJECT] Sentimental Analysis on Any Dataset Using Rapidminer
-### DATE: 
+### DATE: 05-12-2026
 ### AIM: To create a project for Sentimental Analysis on Any Dataset a Using Rapidminer
 ### Description: 
 <div align = "justify">
@@ -27,4 +27,9 @@
 
 ### Output:
 
+<img width="1570" height="893" alt="image" src="https://github.com/user-attachments/assets/2a3f0c57-ad69-4900-858f-db5ab74d3360" />
+<img width="1540" height="892" alt="image" src="https://github.com/user-attachments/assets/e245fc14-fd38-446b-aad5-824ec93cc6b3" />
+
+
 ### Result:
+The Excel data was imported into RapidMiner, sentiment analysis was performed using the Generate Attributes operator with the VADER algorithm, and the results were analyzed and exported to a new Excel file successfully.
